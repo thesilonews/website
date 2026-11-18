@@ -35,9 +35,7 @@
       <h1>{story.title}</h1>
       <p class="small meta">{story.placeName}, {apDate(story.date)}</p>
       <p class="summary">{story.summary}</p>
-      {#if !story.video}
-        <p class="small"><a href="#sources">Jump to the sources</a></p>
-      {/if}
+      <p class="small"><a href="#sources">Jump to the sources</a></p>
     </div>
   </header>
 

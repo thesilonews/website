@@ -35,7 +35,7 @@
   }
   @media (min-width: 720px) {
     .row {
-      grid-template-columns: 1fr auto;
+      grid-template-columns: minmax(0, 1fr) max-content;
       align-items: start;
     }
   }

@@ -23,7 +23,7 @@
 <h1 class="visually-hidden">The Silo: sources for every video</h1>
 
 {#if lead}
-  <section class="lead wrap" aria-labelledby="lead-title">
+  <section class="lead wrap" class:vertical={lead.video?.youtube && lead.video.aspect === "9:16"} aria-labelledby="lead-title">
     <div class="media">
       {#if lead.video?.youtube}
         <VideoEmbed video={lead.video} title={lead.title} eager />
@@ -150,6 +150,10 @@
     }
     .text {
       padding-top: 0;
+    }
+    /* A vertical video keeps its own width, and the Sources bar under it matches. */
+    .lead.vertical {
+      grid-template-columns: min(400px, calc(80vh * 9 / 16)) minmax(0, 1fr);
     }
   }
   .feed {

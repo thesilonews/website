@@ -2,6 +2,10 @@
 // raw HTML in them is trusted; links leave the site in a new tab, and images carry their alt text as a caption.
 import { Marked, type Tokens } from "marked";
 
+// Images load lazily. A review build for screenshots sets VITE_SILO_EAGER_IMAGES=1, because a background browser tab never
+// fetches lazy images and the capture would show empty figures.
+const loading = import.meta.env.VITE_SILO_EAGER_IMAGES === "1" ? "eager" : "lazy";
+
 const escapeAttr = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
 const md = new Marked({
@@ -16,7 +20,7 @@ const md = new Marked({
     },
     image(token: Tokens.Image): string {
       const alt = escapeAttr(token.text);
-      return `<figure><img src="${escapeAttr(token.href)}" alt="${alt}" loading="lazy" decoding="async"><figcaption>${alt}</figcaption></figure>`;
+      return `<figure><img src="${escapeAttr(token.href)}" alt="${alt}" loading="${loading}" decoding="async"><figcaption>${alt}</figcaption></figure>`;
     },
   },
 });

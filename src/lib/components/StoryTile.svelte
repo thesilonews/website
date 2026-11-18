@@ -10,7 +10,7 @@
   <a href="/{story.slug}" class="link">
     <div class="still">
       {#if story.still}
-        <img src={story.still} alt={story.stillAlt ?? ""} loading="lazy" decoding="async" />
+        <img src={story.still} alt={story.stillAlt ?? ""} loading={import.meta.env.VITE_SILO_EAGER_IMAGES === "1" ? "eager" : "lazy"} decoding="async" />
       {/if}
     </div>
     <svelte:element this={`h${headingLevel}`} class="title">{story.title}</svelte:element>
