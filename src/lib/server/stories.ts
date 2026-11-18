@@ -1,6 +1,6 @@
 // Loads every story file at build time. Pages import from here; nothing reads a database.
-import { collectStories, parseStory } from "$lib/content/parse";
-import type { Story } from "$lib/content/types";
+import { collectStories, parseStory } from "#lib/content/parse.ts";
+import type { Story } from "#lib/content/types.ts";
 
 const files = import.meta.glob("/src/content/stories/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 

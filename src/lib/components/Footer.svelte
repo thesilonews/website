@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Mark from "$lib/brand/Mark.svelte";
-  import { SITE } from "$lib/site";
+  import Mark from "#lib/brand/Mark.svelte";
+  import { SITE } from "#lib/site.ts";
 </script>
 
 <footer>

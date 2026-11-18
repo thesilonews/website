@@ -1,8 +1,8 @@
 import { error } from "@sveltejs/kit";
-import { moreFromPlace } from "$lib/content/parse";
-import { toTile } from "$lib/content/tile";
-import { renderMarkdown } from "$lib/server/markdown";
-import { stories, storyBySlug } from "$lib/server/stories";
+import { moreFromPlace } from "#lib/content/parse.ts";
+import { toTile } from "#lib/content/tile.ts";
+import { renderMarkdown } from "#lib/server/markdown.ts";
+import { stories, storyBySlug } from "#lib/server/stories.ts";
 import type { EntryGenerator, PageServerLoad } from "./$types";
 
 // Every story is its own page at the root: thesilonews.com/<slug>.

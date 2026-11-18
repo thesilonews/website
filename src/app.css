@@ -3,7 +3,7 @@
    Display type is Optima (macOS and iOS ship it). Elsewhere it falls back to Ysabeau Office, an OFL flared humanist
    sans with Optima's chiseled stroke endings, self-hosted below, and never to a generic sans first.
    Source lines and small type are News Cycle, the free News Gothic revival the 1961 quads were lettered in. */
-@import "$lib/brand/tokens.css";
+@import "./lib/brand/tokens.css";
 
 @font-face {
   font-family: "Ysabeau Office";

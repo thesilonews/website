@@ -1,11 +1,11 @@
 <script lang="ts">
-  import Meta from "$lib/components/Meta.svelte";
-  import Sources from "$lib/components/Sources.svelte";
-  import StoryTile from "$lib/components/StoryTile.svelte";
-  import Support from "$lib/components/Support.svelte";
-  import VideoEmbed from "$lib/components/VideoEmbed.svelte";
-  import { PLACE_LABEL, PLACE_REGION } from "$lib/content/types";
-  import { apDate } from "$lib/format";
+  import Meta from "#lib/components/Meta.svelte";
+  import Sources from "#lib/components/Sources.svelte";
+  import StoryTile from "#lib/components/StoryTile.svelte";
+  import Support from "#lib/components/Support.svelte";
+  import VideoEmbed from "#lib/components/VideoEmbed.svelte";
+  import { PLACE_LABEL, PLACE_REGION } from "#lib/content/types.ts";
+  import { apDate } from "#lib/format.ts";
 
   let { data } = $props();
   const story = $derived(data.story);

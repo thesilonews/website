@@ -1,5 +1,5 @@
-import { stories } from "$lib/server/stories";
-import { toTile } from "$lib/content/tile";
+import { stories } from "#lib/server/stories.ts";
+import { toTile } from "#lib/content/tile.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = () => {

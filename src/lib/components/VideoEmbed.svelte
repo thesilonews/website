@@ -1,7 +1,7 @@
 <script lang="ts">
   // The video at the top of a story: YouTube through youtube-nocookie.com (no tracking cookies until play), with
   // plain links to the same video on the other platforms.
-  import type { Video } from "$lib/content/types";
+  import type { Video } from "#lib/content/types.ts";
 
   type Props = { video: Video; title: string; eager?: boolean };
   let { video, title, eager = false }: Props = $props();

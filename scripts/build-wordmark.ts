@@ -25,6 +25,7 @@ if (!Array.isArray(opened.fonts)) throw new Error(`${OPTIMA} is not a font colle
 const face = opened.fonts.find((f) => String(f.fullName).includes("ExtraBlack") || Buffer.from(f.fullName as Uint8Array).toString().includes("ExtraBlack"));
 if (!face) throw new Error(`Optima ExtraBlack not found in ${OPTIMA}`);
 if (face.unitsPerEm !== 1000) throw new Error(`expected 1000 units per em, got ${face.unitsPerEm}`);
+const font: Face = face;
 
 const EM = 1000;
 // CSS line-height 1: the line box is 1em tall and the content area (ascent + descent) is centred in it.
@@ -37,13 +38,14 @@ const iWidth = 0.4 * EM;
 const iSide = 0.04 * EM;
 
 function setRun(text: string, x0: number): { d: string[]; x: number; maxY: number; minY: number } {
-  const run = face.layout(text);
+  const run = font.layout(text);
   const d: string[] = [];
   let x = x0;
   let maxY = -Infinity;
   let minY = Infinity;
   run.glyphs.forEach((g, i) => {
     const p = run.positions[i];
+    if (!p) throw new Error(`no position for glyph ${i} of "${text}"`);
     const gx = x + p.xOffset;
     const gy = p.yOffset;
     const svg = g.path.mapPoints((px, py) => [round(gx + px), round(-(gy + py))]).toSVG();

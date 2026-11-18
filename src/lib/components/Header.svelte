@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Mark from "$lib/brand/Mark.svelte";
-  import Wordmark from "$lib/brand/Wordmark.svelte";
+  import Mark from "#lib/brand/Mark.svelte";
+  import Wordmark from "#lib/brand/Wordmark.svelte";
   import { page } from "$app/state";
 
   const nav = [

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import type { TileStory } from "$lib/content/tile";
-  import { apDate } from "$lib/format";
+  import type { TileStory } from "#lib/content/tile.ts";
+  import { apDate } from "#lib/format.ts";
 
   type Props = { story: TileStory; headingLevel?: 2 | 3 };
   let { story, headingLevel = 3 }: Props = $props();

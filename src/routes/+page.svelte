@@ -1,12 +1,12 @@
 <script lang="ts">
-  import Meta from "$lib/components/Meta.svelte";
-  import Newsletter from "$lib/components/Newsletter.svelte";
-  import StoryTile from "$lib/components/StoryTile.svelte";
-  import Support from "$lib/components/Support.svelte";
-  import VideoEmbed from "$lib/components/VideoEmbed.svelte";
-  import { PLACES, PLACE_LABEL, inPlace, type Place } from "$lib/content/types";
-  import { apDate } from "$lib/format";
-  import { SITE } from "$lib/site";
+  import Meta from "#lib/components/Meta.svelte";
+  import Newsletter from "#lib/components/Newsletter.svelte";
+  import StoryTile from "#lib/components/StoryTile.svelte";
+  import Support from "#lib/components/Support.svelte";
+  import VideoEmbed from "#lib/components/VideoEmbed.svelte";
+  import { PLACES, PLACE_LABEL, inPlace, type Place } from "#lib/content/types.ts";
+  import { apDate } from "#lib/format.ts";
+  import { SITE } from "#lib/site.ts";
 
   let { data } = $props();
 

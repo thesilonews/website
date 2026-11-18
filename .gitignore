@@ -1,10 +1,7 @@
-.next/
 node_modules/
+.svelte-kit/
+.vercel/
+build/
 .env
-.env.local
-.env.*.local
-.env.production
-*.db
-*.db-journal
-dist/
-.vercel
+.env.*
+.DS_Store

@@ -1,7 +1,7 @@
 <script lang="ts">
   // One Support block: two Stripe Payment Links set in src/lib/site.ts. Until a link is filled in, its button is a
   // plain label that goes nowhere and says so, never a made-up URL. scripts/check-build.ts lists what is unset.
-  import { SUPPORT, stripeLink } from "$lib/site";
+  import { SUPPORT, stripeLink } from "#lib/site.ts";
 
   type Props = { headingLevel?: 2 | 3 };
   let { headingLevel = 2 }: Props = $props();

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Meta from "$lib/components/Meta.svelte";
-  import { SITE } from "$lib/site";
+  import Meta from "#lib/components/Meta.svelte";
+  import { SITE } from "#lib/site.ts";
 </script>
 
 <Meta title="About" description="Who makes The Silo, how every claim is sourced, how corrections work, and how to reach us." path="/about" />

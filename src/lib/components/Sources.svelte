@@ -1,8 +1,8 @@
 <script lang="ts">
   // Sources, numbered in the order the video says things. Each line: the claim as said, its time in the video, the
   // record(s) it rests on, linked straight to the record. An article's plain source list has records only.
-  import type { Source } from "$lib/content/types";
-  import { toSeconds } from "$lib/format";
+  import type { Source } from "#lib/content/types.ts";
+  import { toSeconds } from "#lib/format.ts";
 
   type Props = { sources: Source[]; youtube?: string };
   let { sources, youtube }: Props = $props();

@@ -1,6 +1,6 @@
 <script lang="ts">
-  import Meta from "$lib/components/Meta.svelte";
-  import Support from "$lib/components/Support.svelte";
+  import Meta from "#lib/components/Meta.svelte";
+  import Support from "#lib/components/Support.svelte";
 </script>
 
 <Meta title="Support" description="Help pay for The Silo's records and time: once, or $5 a month." path="/support" />

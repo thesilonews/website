@@ -2,7 +2,7 @@
   // Buttondown's plain embed form: a standard HTML form posting to Buttondown, no server and no API key.
   // Buttondown asks that this endpoint be a form action, not a fetch, so subscribers can finish its CAPTCHA
   // (docs.buttondown.com/building-your-subscriber-base, read 2026-11-17).
-  import { buttondownAction } from "$lib/site";
+  import { buttondownAction } from "#lib/site.ts";
 
   const action = buttondownAction();
 </script>

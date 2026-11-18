@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { SITE } from "$lib/site";
+  import { SITE } from "#lib/site.ts";
 
   type Props = { title?: string; description: string; path: string; image?: string; noindex?: boolean };
   let { title, description, path, image, noindex = false }: Props = $props();
