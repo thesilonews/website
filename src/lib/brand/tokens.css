@@ -1,0 +1,31 @@
+/* Copied by scripts/sync-tokens.ts from style-guide/kit/src/tokens.ts. Do not edit; edit the style guide and re-run. */
+:root {
+  --silo-field: #5CCDD1;
+  --silo-ink: #3B3134;
+  --silo-paper: #F4F5F2;
+  --silo-yellow: #F9D60E;
+  --silo-orange: #FCB414;
+  --silo-coral: #F2855E;
+  --silo-chartreuse: #D5E44D;
+  --silo-lavender: #B5AAC1;
+  --silo-map-paper: #FCFCFC;
+  --silo-map-urban: #F1D5D2;
+  --silo-map-road: #D53C45;
+  --silo-map-revision: #B2619D;
+  --silo-map-revisionTint: #EBD0E7;
+  --silo-map-park: #A6DD79;
+  --silo-map-water: #ADE2E4;
+  --silo-map-waterLine: #4BA8B8;
+  --silo-map-contour: #91775E;
+  --silo-map-label: #494E42;
+  --silo-seq-map-1: #F7E5E6;
+  --silo-seq-map-2: #F0C2C5;
+  --silo-seq-map-3: #E99CA1;
+  --silo-seq-map-4: #DF6C73;
+  --silo-seq-map-5: #D53C45;
+  --silo-cat-map-1: #D53C45;
+  --silo-cat-map-2: #B2619D;
+  --silo-cat-map-3: #ADE2E4;
+  --silo-cat-map-4: #A6DD79;
+  --silo-cat-map-5: #494E42;
+}

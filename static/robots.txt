@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thesilonews.com/sitemap.xml
