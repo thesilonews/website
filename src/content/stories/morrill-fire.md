@@ -80,7 +80,7 @@ The final toll: 643,074 acres across western Nebraska, 98% contained by March 20
 
 The fire's speed was not a fluke. On March 12, sustained wind gusts exceeded 60 mph, temperatures hit the 80s — 40 degrees above normal for March in western Nebraska — and relative humidity dropped below 15%. The region was deep in drought; the rangeland grass was cured and dead. NOAA's GOES-18 weather satellite (the same one that tracks summer storms rolling in off the Rockies) logged the fire's heat output near the top of what its instruments can measure, above 1,700 megawatts of radiated energy. The fire ran 65 miles in roughly eight hours before a cold front briefly slowed it.
 
-![A European Space Agency satellite captured this image the morning of March 13, less than 24 hours after ignition near Angora. The enhanced infrared satellite view makes burned areas glow red. The white outline shows the final fire perimeter — roughly 65 miles end to end.](/images/morrill-fire-ownership/morrill-fire-sentinel-v2.png)
+![A European Space Agency satellite captured this image the morning of March 13, less than 24 hours after ignition near Angora. The enhanced infrared satellite view makes burned areas glow red. The white outline shows the final fire perimeter — roughly 65 miles end to end.](/images/morrill-fire-ownership/morrill-fire-sentinel-v2.jpg)
 
 ---
 
