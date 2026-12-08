@@ -6,7 +6,8 @@
 
   const fullTitle = $derived(title ? `${title} | ${SITE.name}` : SITE.name);
   const url = $derived(`${SITE.url}${path}`);
-  const imageUrl = $derived(image ? `${SITE.url}${image}` : undefined);
+  // No page image: the brand share card (1200 x 630, rendered from the style-guide kit, OG-Website).
+  const imageUrl = $derived(`${SITE.url}${image ?? "/og.jpg"}`);
 </script>
 
 <svelte:head>
@@ -18,10 +19,13 @@
   <meta property="og:description" content={description} />
   <meta property="og:url" content={url} />
   <meta property="og:type" content="website" />
-  {#if imageUrl}
-    <meta property="og:image" content={imageUrl} />
-    <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image" content={imageUrl} />
+  {#if !image}
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Silo: the center-pivot mark and wordmark, thesilonews.com" />
   {/if}
+  <meta name="twitter:card" content="summary_large_image" />
   {#if noindex}
     <meta name="robots" content="noindex" />
   {/if}

@@ -6,7 +6,7 @@ import { PLACES, PLACE_REGION, type Aspect, type Correction, type Place, type So
 /** Paths the site uses itself; a story slug may not take one. */
 export const RESERVED_SLUGS = new Set([
   "about", "support", "stories", "archive", "newsletter", "fonts", "images", "stills",
-  "api", "favicon.svg", "robots.txt", "sitemap.xml", "_app",
+  "api", "favicon.svg", "favicon.ico", "apple-touch-icon.png", "og.jpg", "robots.txt", "sitemap.xml", "_app",
 ]);
 
 /** Short enough to say out loud in a video: "thesilonews.com/lead-lines". */
