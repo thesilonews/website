@@ -21,7 +21,7 @@ export const SUPPORT = {
 export const NEWSLETTER = {
   // TO FILL: the Buttondown username (the part after buttondown.com/ on the newsletter's public page).
   // The form posts straight to Buttondown's embed endpoint, so the site needs no server or API key.
-  buttondownUsername: "",
+  buttondownUsername: "thesilonews",
 } as const;
 
 /** The Buttondown embed form endpoint, or null until the username is filled in. */
